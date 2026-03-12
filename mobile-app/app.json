@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "RAG AI Assistant",
+    "slug": "rag-mobile-app",
+    "version": "1.0.0",
+    "sdkVersion": "55.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ragapp.mobile"
+    },
+    "android": {
+      "package": "com.ragapp.mobile"
+    },
+    "web": {
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}

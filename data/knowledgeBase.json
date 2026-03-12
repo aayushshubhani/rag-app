@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "category": "React Native",
+    "question": "What is React Native?",
+    "content": "React Native is an open-source mobile application framework created by Facebook. It allows developers to build native mobile applications for iOS and Android using JavaScript and React. Unlike traditional mobile development, React Native enables code sharing across platforms while maintaining native performance and user experience."
+  },
+  {
+    "id": 2,
+    "category": "React Native",
+    "question": "What is Expo?",
+    "content": "Expo is a framework and platform for universal React applications. It provides a set of tools and services built around React Native that makes it easier to build, deploy, and iterate on iOS, Android, and web apps from the same codebase. Expo includes features like over-the-air updates, easy access to native APIs, and a development client for testing."
+  },
+  {
+    "id": 3,
+    "category": "AI & Machine Learning",
+    "question": "What is RAG (Retrieval-Augmented Generation)?",
+    "content": "RAG is an AI framework that combines information retrieval with text generation. It works by first retrieving relevant documents from a knowledge base using semantic search, then using those documents as context to generate accurate, informed responses. This approach reduces hallucinations and allows AI models to provide answers based on specific, up-to-date information rather than just their training data."
+  },
+  {
+    "id": 4,
+    "category": "AI & Machine Learning",
+    "question": "What is Gemini API?",
+    "content": "Gemini API is Google's latest and most capable AI model family. It provides powerful natural language understanding and generation capabilities. The API supports various tasks including text generation, embeddings for semantic search, multi-turn conversations, and vision understanding. It's designed to be efficient, accurate, and easy to integrate into applications."
+  },
+  {
+    "id": 5,
+    "category": "Development",
+    "question": "What are embeddings?",
+    "content": "Embeddings are numerical vector representations of text, images, or other data that capture semantic meaning. In the context of RAG, text embeddings convert words and sentences into high-dimensional vectors where semantically similar content is positioned closer together in vector space. This enables efficient similarity search and retrieval of relevant information."
+  },
+  {
+    "id": 6,
+    "category": "Development",
+    "question": "What is cosine similarity?",
+    "content": "Cosine similarity is a metric used to measure how similar two vectors are, regardless of their magnitude. It calculates the cosine of the angle between two vectors in a multi-dimensional space. In RAG systems, cosine similarity is used to compare the embedding of a user's query with document embeddings to find the most relevant context. Values range from -1 to 1, where 1 indicates identical direction."
+  },
+  {
+    "id": 7,
+    "category": "React Native",
+    "question": "What are React Hooks?",
+    "content": "React Hooks are functions that let you use state and other React features in functional components. Common hooks include useState for managing component state, useEffect for side effects, useContext for consuming context, and useMemo for performance optimization. Hooks enable cleaner, more reusable code without the need for class components."
+  },
+  {
+    "id": 8,
+    "category": "Development",
+    "question": "What is a REST API?",
+    "content": "REST (Representational State Transfer) API is an architectural style for building web services. It uses standard HTTP methods like GET, POST, PUT, and DELETE to perform operations on resources. REST APIs are stateless, meaning each request contains all information needed to process it. They typically return data in JSON format and follow a client-server architecture."
+  },
+  {
+    "id": 9,
+    "category": "Security",
+    "question": "Why should API keys be kept secure?",
+    "content": "API keys should never be exposed in frontend code or public repositories because they can be extracted and misused. If compromised, unauthorized users could make API calls on your behalf, potentially causing financial charges, data breaches, or service disruptions. Best practice is to store API keys in environment variables on the server side and never send them to client applications."
+  },
+  {
+    "id": 10,
+    "category": "UI/UX Design",
+    "question": "What is dark mode and why is it important?",
+    "content": "Dark mode is a color scheme that uses light-colored text and UI elements on dark backgrounds. It reduces eye strain in low-light conditions, saves battery life on OLED screens, and provides a modern aesthetic. Implementing dark mode requires a centralized theme system that dynamically adjusts colors, backgrounds, and UI elements based on user preference or system settings."
+  },
+  {
+    "id": 11,
+    "category": "React Native",
+    "question": "What is the difference between React Native and Flutter?",
+    "content": "React Native uses JavaScript and React, allowing web developers to leverage existing skills. It compiles to native components and has a large ecosystem. Flutter uses Dart language and creates its own rendering engine, potentially offering more consistent UI across platforms. React Native has better third-party library support, while Flutter often has better performance and more customizable widgets."
+  },
+  {
+    "id": 12,
+    "category": "Development",
+    "question": "What is a vector database?",
+    "content": "A vector database is a specialized database designed to store and efficiently search high-dimensional vector embeddings. Unlike traditional databases that use exact matching, vector databases perform similarity searches using algorithms like approximate nearest neighbors (ANN). Popular vector databases include Pinecone, Chroma, FAISS, and Weaviate. They're essential for RAG systems and semantic search applications."
+  }
+]
